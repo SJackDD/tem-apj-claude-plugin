@@ -9,7 +9,7 @@
     {
       "name": "tem-apj-tools",
       "source": "./tem-apj-tools",
-      "description": "Automation skills for the Datadog TEM APJ team. Currently includes the TEM APJ Standup notes workflow (capture Zoom AI Companion summary, publish a child Confluence page, and append a row to the parent Meeting Notes table)."
+      "description": "Automation skills for the Datadog TEM APJ team. Includes the TEM APJ Standup notes workflow and the per-customer Google Drive folder setup workflow."
     }
   ]
 }

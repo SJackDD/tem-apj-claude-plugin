@@ -1,7 +1,7 @@
 {
   "name": "tem-apj-tools",
-  "version": "0.1.0",
-  "description": "Automation skills for the Datadog Technical Enablement (TEM) APJ team — starting with the TEM APJ Standup notes workflow.",
+  "version": "0.2.0",
+  "description": "Automation skills for the Datadog Technical Enablement (TEM) APJ team — TEM APJ Standup notes and per-customer Drive folder setup.",
   "author": {
     "name": "Datadog TEM APJ team",
     "email": "stephen.jack@datadoghq.com"
@@ -14,6 +14,8 @@
     "apj",
     "confluence",
     "zoom",
-    "meeting-notes"
+    "meeting-notes",
+    "google-drive",
+    "jira"
   ]
 }
