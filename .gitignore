@@ -6,6 +6,3 @@
 *.plugin
 node_modules/
 __pycache__/
-
-# Local Claude Code working state
-.claude/
