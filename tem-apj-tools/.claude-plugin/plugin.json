@@ -6,8 +6,8 @@
     "name": "Datadog TEM APJ team",
     "email": "stephen.jack@datadoghq.com"
   },
-  "repository": "https://github.com/DataDog/tem-apj-claude-plugin",
-  "homepage": "https://github.com/DataDog/tem-apj-claude-plugin",
+  "repository": "https://github.com/SJackDD/tem-apj-claude-plugin",
+  "homepage": "https://github.com/SJackDD/tem-apj-claude-plugin",
   "keywords": [
     "datadog",
     "tem",
