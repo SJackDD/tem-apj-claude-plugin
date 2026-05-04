@@ -1,0 +1,19 @@
+{
+  "name": "tem-apj-tools",
+  "version": "0.1.0",
+  "description": "Automation skills for the Datadog Technical Enablement (TEM) APJ team — starting with the TEM APJ Standup notes workflow.",
+  "author": {
+    "name": "Datadog TEM APJ team",
+    "email": "stephen.jack@datadoghq.com"
+  },
+  "repository": "https://github.com/DataDog/tem-apj-claude-plugin",
+  "homepage": "https://github.com/DataDog/tem-apj-claude-plugin",
+  "keywords": [
+    "datadog",
+    "tem",
+    "apj",
+    "confluence",
+    "zoom",
+    "meeting-notes"
+  ]
+}

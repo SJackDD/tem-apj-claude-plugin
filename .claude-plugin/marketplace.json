@@ -1,0 +1,15 @@
+{
+  "name": "tem-apj-marketplace",
+  "owner": {
+    "name": "Datadog TEM APJ team",
+    "email": "stephen.jack@datadoghq.com"
+  },
+  "description": "Plugin marketplace for the Datadog TEM APJ team.",
+  "plugins": [
+    {
+      "name": "tem-apj-tools",
+      "source": "./tem-apj-tools",
+      "description": "Automation skills for the Datadog TEM APJ team. Currently includes the TEM APJ Standup notes workflow (capture Zoom AI Companion summary, publish a child Confluence page, and append a row to the parent Meeting Notes table)."
+    }
+  ]
+}
